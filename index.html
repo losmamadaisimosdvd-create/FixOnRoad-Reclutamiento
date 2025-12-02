@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Únete al Equipo | Fix On Road</title>
+    <style>
+        :root {
+            --primary: #00E5FF; /* Cian del logo */
+            --dark: #121212;
+            --card-bg: #1E1E1E;
+            --text: #ffffff;
+            --accent: #FFD700; /* Toque dorado de los conectores del logo */
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--dark);
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        header {
+            background: rgba(0,0,0,0.9);
+            padding: 20px;
+            display: flex;
+            justify_content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 2px solid var(--primary);
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-img {
+            height: 60px; /* Ajusta según tu imagen */
+            width: auto;
+        }
+
+        .brand-name {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            background: radial-gradient(circle at center, #2a2a2a 0%, #121212 100%);
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        .highlight {
+            color: var(--primary);
+            text-shadow: 0 0 10px rgba(0, 229, 255, 0.5);
+        }
+
+        p.subtitle {
+            font-size: 1.2rem;
+            color: #ccc;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        /* Vacantes - Cards */
+        .vacancies {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            padding: 50px 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid #333;
+            border-radius: 15px;
+            padding: 30px;
+            width: 300px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 229, 255, 0.2);
+            border-color: var(--primary);
+        }
+
+        .card h3 {
+            color: var(--primary);
+            margin-top: 0;
+        }
+
+        .card ul {
+            text-align: left;
+            padding-left: 20px;
+            font-size: 0.9rem;
+            color: #ddd;
+        }
+
+        .badge {
+            background: var(--accent);
+            color: #000;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            position: absolute;
+            top: 15px;
+            right: 15px;
+        }
+
+        /* Formulario Interactivo */
+        .form-section {
+            background: #1a1a1a;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+            background: #252525;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: var(--primary);
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border-radius: 5px;
+            border: 1px solid #444;
+            background: #333;
+            color: white;
+            box-sizing: border-box; /* Fix padding issues */
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        button.cta-btn {
+            background: linear-gradient(45deg, var(--primary), #00b8cc);
+            color: #000;
+            font-weight: bold;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            transition: 0.3s;
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        button.cta-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px var(--primary);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            border-top: 1px solid #333;
+            font-size: 0.8rem;
+            color: #666;
+        }
+
+        /* Animación simple */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="logo.png" alt="Fix On Road Logo" class="logo-img">
+            <span class="brand-name">Fix On Road</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h1 class="animate-float">Repara el Futuro <span class="highlight">Hoy</span></h1>
+        <p class="subtitle">"Fix Your Devices Just With A Click". Únete a la startup líder en reparación móvil en Jocotitlán.</p>
+        <a href="#postulate" style="text-decoration:none;"><button class="cta-btn" style="width: auto;">¡Postularme Ahora!</button></a>
+    </section>
+
+    <section class="vacancies">
+        <div class="card">
+            <span class="badge">VACANTE</span>
+            <h3>Transportista de Materia Prima</h3>
+            <p>¿Te apasiona el manejo y la logística?</p>
+            <ul>
+                <li><strong>Requisito:</strong> Licencia A o B vigente.</li>
+                <li><strong>Misión:</strong> Gestionar inventario móvil y rutas.</li>
+                <li><strong>Habilidad:</strong> Manejo defensivo y organización.</li>
+                <li><strong>Ubicación:</strong> Rutas en Jocotitlán y alrededores.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <span class="badge">VACANTE</span>
+            <h3>Atención a Clientes</h3>
+            <p>La voz de nuestra tecnología.</p>
+            <ul>
+                <li><strong>Requisito:</strong> Facilidad de palabra y empatía.</li>
+                <li><strong>Misión:</strong> Agendar servicios y resolver dudas.</li>
+                <li><strong>Habilidad:</strong> Manejo de CRM y resolución de conflictos.</li>
+                <li><strong>Modalidad:</strong> Híbrido (Oficina/Casa).</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="postulate" class="form-section">
+        <h2>Inicia tu Proceso de Selección</h2>
+        <p>Completa este formulario y el equipo de RRHH recibirá tu solicitud al instante.</p>
+        
+        <form action="https://formspree.io/f/xeoykklw" method="POST">
+            
+            <div class="input-group">
+                <label>Nombre Completo</label>
+                <input type="text" name="nombre" required placeholder="Ej. Juan Pérez">
+            </div>
+
+            <div class="input-group">
+                <label>Correo Electrónico</label>
+                <input type="email" name="email" required placeholder="juan@email.com">
+            </div>
+
+            <div class="input-group">
+                <label>Teléfono (WhatsApp)</label>
+                <input type="tel" name="telefono" required placeholder="55 1234 5678">
+            </div>
+
+            <div class="input-group">
+                <label>Puesto de Interés</label>
+                <select name="puesto" required>
+                    <option value="" disabled selected>Selecciona una vacante</option>
+                    <option value="Transportista">Transportista de Materia Prima</option>
+                    <option value="AtencionClientes">Atención a Clientes</option>
+                    <option value="Tecnico">Técnico (Lista de espera)</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Cuéntanos brevemente sobre tu experiencia:</label>
+                <textarea name="experiencia" rows="4" placeholder="Tengo experiencia en..."></textarea>
+            </div>
+
+            <button type="submit" class="cta-btn">Enviar Solicitud 🚀</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Fix On Road S. de R.L. | Jocotitlán, Edo. Méx.</p>
+        <p>Contacto: info@fixonroad.mx | Privacidad de Datos Asegurada</p>
+    </footer>
+
+</body>
+</html>
